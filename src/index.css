@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-border: hsl(240 5% 84%);
+  --color-input: hsl(240 5% 84%);
+  --color-ring: hsl(240 5% 65%);
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(240 10% 4%);
+
+  --color-primary: hsl(240 6% 10%);
+  --color-primary-foreground: hsl(0 0% 98%);
+
+  --color-secondary: hsl(240 5% 96%);
+  --color-secondary-foreground: hsl(240 6% 10%);
+
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+
+  --color-muted: hsl(240 5% 96%);
+  --color-muted-foreground: hsl(240 4% 46%);
+
+  --color-accent: hsl(240 5% 96%);
+  --color-accent-foreground: hsl(240 6% 10%);
+
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(240 10% 4%);
+
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(240 10% 4%);
+
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --radius-sm: calc(0.5rem - 4px);
+}
+
+/* Recharts-compatible raw HSL values (used via getComputedStyle in JS) */
+:root {
+  --chart-bg: 0 0% 100%;
+  --chart-border: 240 5% 84%;
+  --chart-text: 240 4% 46%;
+  --chart-cursor: 240 5% 92%;
+  --chart-grid: 240 5% 90%;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    @apply antialiased;
+  }
+}
+
+.dark {
+  --color-background: hsl(224 14% 10%);
+  --color-foreground: hsl(0 0% 95%);
+
+  --color-card: hsl(224 14% 13%);
+  --color-card-foreground: hsl(0 0% 95%);
+
+  --color-popover: hsl(224 14% 13%);
+  --color-popover-foreground: hsl(0 0% 95%);
+
+  --color-primary: hsl(217 91% 60%);
+  --color-primary-foreground: hsl(0 0% 100%);
+
+  --color-secondary: hsl(224 14% 18%);
+  --color-secondary-foreground: hsl(0 0% 95%);
+
+  --color-muted: hsl(224 14% 18%);
+  --color-muted-foreground: hsl(215 14% 60%);
+
+  --color-accent: hsl(224 14% 18%);
+  --color-accent-foreground: hsl(0 0% 95%);
+
+  --color-destructive: hsl(0 72% 51%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+
+  --color-border: hsl(224 14% 20%);
+  --color-input: hsl(224 14% 20%);
+  --color-ring: hsl(217 91% 60%);
+
+  /* Recharts dark mode values */
+  --chart-bg: 224 14% 13%;
+  --chart-border: 224 14% 20%;
+  --chart-text: 215 14% 60%;
+  --chart-cursor: 224 14% 20%;
+  --chart-grid: 224 14% 18%;
+}
+
